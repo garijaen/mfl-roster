@@ -401,8 +401,8 @@ body { margin:0; background:#0A1324; color:#DAE2FA; font-family:"Instrument Sans
       const card = node('article', 'w-full min-h-[240px] rounded-xl bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm text-center transition-opacity duration-state-change' + (queryWasSeen ? ' opacity-40' : ''));
       card.setAttribute('aria-label', 'Jugador número ' + player.number + ': ' + player.name + (queryWasSeen ? ', consultado anteriormente' : ''));
       card.appendChild(node('p', 'font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant', queryWasSeen ? 'Ya consultado' : 'Jugador'));
-      card.appendChild(node('p', 'font-headline text-[76px] leading-none text-dark-secondary tabular-nums', '#' + player.number));
       card.appendChild(node('h2', 'font-headline text-[32px] leading-tight text-dark-on-surface break-words w-full', player.name.toLocaleUpperCase('es')));
+      card.appendChild(node('p', 'font-headline text-[76px] leading-none text-dark-secondary tabular-nums', '#' + player.number));
       const hint = node('p', 'mt-gutter-sm font-body text-label-sm text-dark-on-surface-variant', 'La lista regresa 3 segundos después de escribir');
       resultsContainer.append(card, hint);
       return;
